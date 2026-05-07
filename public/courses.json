@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "name": "React for Beginners",
+    "instructor": "John Doe",
+    "duration": "6 weeks",
+    "category": "Frontend",
+    "rating": 4.5,
+    "image": "https://th.bing.com/th/id/OIP.HLxLvGJV-6r8ZR8AK4F9KAHaEO?w=298&h=180&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3"
+  },
+  {
+    "id": 2,
+    "name": "Advanced Java",
+    "instructor": "Jane Smith",
+    "duration": "8 weeks",
+    "category": "Backend",
+    "rating": 4.7,
+    "image": "https://th.bing.com/th/id/OIP.xe0xbD-tT_hYGugJY-8DEAHaFj?w=243&h=182&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3"
+  },
+  {
+    "id": 3,
+    "name": "Full Stack Development",
+    "instructor": "David Lee",
+    "duration": "10 weeks",
+    "category": "Full Stack",
+    "rating": 4.8,
+    "image": "https://th.bing.com/th/id/OIP.PH9nPXJVyro_6MkBTS7CxAHaFj?w=237&h=180&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3"
+  },
+  {
+    "id": 4,
+    "name": "Data Structures",
+    "instructor": "Alice Brown",
+    "duration": "5 weeks",
+    "category": "Computer Science",
+    "rating": 4.3,
+    "image": "https://th.bing.com/th/id/OIP.VYwdJAA7mV2pbffGQ3d3LgHaH0?w=178&h=187&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3"
+  }
+]
